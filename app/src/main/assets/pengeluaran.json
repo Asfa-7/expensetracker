@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "judul": "Makan Siang",
+    "kategori": "Makanan",
+    "jumlah": 25000,
+    "tanggal": "2025-06-17",
+    "catatan": "Nasi padang"
+  },
+  {
+    "id": 2,
+    "judul": "Bensin",
+    "kategori": "Transportasi",
+    "jumlah": 50000,
+    "tanggal": "2025-06-17",
+    "catatan": "Isi full tank"
+  },
+  {
+    "id": 3,
+    "judul": "Netflix",
+    "kategori": "Hiburan",
+    "jumlah": 54000,
+    "tanggal": "2025-06-16",
+    "catatan": "Langganan bulanan"
+  }
+]

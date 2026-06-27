@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gray_light">#121212</color>
+    <color name="gray_text">#B0B0B0</color>
+
+    <!-- Warna ringkasan/summary di Statistik (mode malam) -->
+    <color name="bg_summary_purple">#2D1F3F</color>
+    <color name="bg_summary_green">#1B3B22</color>
+    <color name="bg_summary_orange">#3E2A14</color>
+
+    <color name="text_summary_purple">#D1C4E9</color>
+    <color name="text_summary_green">#C8E6C9</color>
+    <color name="text_summary_orange">#FFE0B2</color>
+</resources>

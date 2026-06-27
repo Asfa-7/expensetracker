@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_text">#757575</color>
+    <color name="red_delete">#F44336</color>
+
+    <!-- Warna per kategori -->
+    <color name="cat_makanan">#FF7043</color>
+    <color name="cat_transportasi">#42A5F5</color>
+    <color name="cat_hiburan">#AB47BC</color>
+    <color name="cat_belanja">#66BB6A</color>
+    <color name="cat_kesehatan">#EF5350</color>
+    <color name="cat_lainnya">#78909C</color>
+
+    <!-- Warna ringkasan/summary di Statistik (mode terang) -->
+    <color name="bg_summary_purple">#EDE7F6</color>
+    <color name="bg_summary_green">#E8F5E9</color>
+    <color name="bg_summary_orange">#FFF3E0</color>
+
+    <color name="text_summary_purple">#6200EE</color>
+    <color name="text_summary_green">#388E3C</color>
+    <color name="text_summary_orange">#E65100</color>
+</resources>
